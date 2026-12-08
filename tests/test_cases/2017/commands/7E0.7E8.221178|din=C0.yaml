@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221178|din=C0
+test_cases:
+- expected_values:
+    ARMADA_FAN_DUTY: 0
+  response: '7E80462117800'
+- expected_values:
+    ARMADA_FAN_DUTY: 12
+  response: 7E8046211780C
+- expected_values:
+    ARMADA_FAN_DUTY: 21
+  response: '7E80462117815'
+- expected_values:
+    ARMADA_FAN_DUTY: 22
+  response: '7E80462117816'
+- expected_values:
+    ARMADA_FAN_DUTY: 41
+  response: '7E80462117829'
+- expected_values:
+    ARMADA_FAN_DUTY: 100
+  response: '7E80462117864'

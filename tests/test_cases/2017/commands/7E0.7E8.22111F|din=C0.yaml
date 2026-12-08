@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22111F|din=C0
+test_cases:
+- expected_values:
+    ARMADA_VARIABLE_VLV_TIM_OIL_T: 48
+  response: "22111F\n7E8 04 62 11 1F 62 "
+- expected_values:
+    ARMADA_VARIABLE_VLV_TIM_OIL_T: 13
+  response: 7E80462111F3F
+- expected_values:
+    ARMADA_VARIABLE_VLV_TIM_OIL_T: 94
+  response: 7E80462111F90

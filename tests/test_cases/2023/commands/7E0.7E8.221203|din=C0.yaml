@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221203|din=C0
+test_cases:
+- expected_values:
+    ARMADA_MIL_DIST: 35
+  response: '7E8056212030023'
