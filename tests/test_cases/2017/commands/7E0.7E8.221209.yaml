@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221209
+test_cases:
+- expected_values:
+    ARMADA_MAF: 5.78
+  response: '7E8056212090242'
+- expected_values:
+    ARMADA_MAF: 6.51
+  response: 7E805621209028B
+- expected_values:
+    ARMADA_MAF: 6.61
+  response: '7E8056212090295'
+- expected_values:
+    ARMADA_MAF: 6.96
+  response: 7E80562120902B8

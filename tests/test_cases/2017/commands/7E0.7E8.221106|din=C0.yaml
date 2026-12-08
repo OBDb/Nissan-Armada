@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221106|din=C0
+test_cases:
+- expected_values:
+    ARMADA_IAT_1106: 34
+  response: '7E80462110654'
