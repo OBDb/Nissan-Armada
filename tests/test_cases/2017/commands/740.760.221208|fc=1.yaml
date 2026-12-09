@@ -1,0 +1,11 @@
+command_id: 740.760.221208|fc=1
+test_cases:
+- expected_values:
+    ARMADA_ABS_STEER_ANG: 0.1
+  response: '760056212080001'
+- expected_values:
+    ARMADA_ABS_STEER_ANG: -8
+  response: 76005621208FFB0
+- expected_values:
+    ARMADA_ABS_STEER_ANG: -0.3
+  response: 76005621208FFFD
