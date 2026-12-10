@@ -4,8 +4,8 @@ test_cases:
     ARMADA_ABS_STEER_ANG: 0.1
   response: '760056212080001'
 - expected_values:
-    ARMADA_ABS_STEER_ANG: -8
-  response: 76005621208FFB0
+    ARMADA_ABS_STEER_ANG: -16.8
+  response: 76005621208FF58
 - expected_values:
-    ARMADA_ABS_STEER_ANG: -0.3
-  response: 76005621208FFFD
+    ARMADA_ABS_STEER_ANG: -0.1
+  response: 76005621208FFFF
