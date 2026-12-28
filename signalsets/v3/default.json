@@ -314,7 +314,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "122A"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2022], "from": 2024 },
   "signals": [
-    {"id": "ARMADA_CRUISE_SET_VSS", "path": "Movement", "fmt": { "len": 16, "max": 3686.34375, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Cruise control set speed"}
+    {"id": "ARMADA_CRUISE_SET_VSS", "path": "Movement", "fmt": { "len": 16, "max": 3686.3438, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Cruise control set speed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1305"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2022], "from": 2024 },
   "signals": [
